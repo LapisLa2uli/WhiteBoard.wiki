@@ -16,7 +16,7 @@ How to reach each capability. For every control, see [[User Guide]].
 
 **How to access.** Top bar → **Home**.
 
-**Related.** Click a row for details. The card border is how soon it is due. The fill is the course.
+**Related.** Click a row for details. The card border is how soon it is due. The fill is the course. Recent grades use that same course color.
 
 ## Course list (left sidebar)
 
@@ -43,7 +43,9 @@ How to reach each capability. For every control, see [[User Guide]].
 
 **How to access.** Top bar → **Assignments**.
 
-**Related.** Search by title. **Old assignments** can skip work due a long time ago, or before a date. **Mark late as submitted** asks you to confirm, then marks every overdue to-do item. Ignore and Mark as submitted are local only.
+**Related.** Search by title. **Old assignments** can skip work due a long time ago, or before a date. **Mark late as submitted** asks you to confirm, then marks every overdue to-do item. Each card has **Open**, **Mark submitted**, and **Ignore**. Ignore and Mark as submitted are local only. A title that mentions a holiday is still an assignment when the course file is homework with a due date and a submission page.
+
+Submitted cards do not count as overdue. They show that the work was submitted, the time WhiteBoard recorded if you marked it in the app, and how long it has been since the deadline.
 
 ## Ignored
 
@@ -55,7 +57,7 @@ How to reach each capability. For every control, see [[User Guide]].
 
 **What it does.** Title, due time, countdown, description when Blackboard sent one, and **Open**.
 
-**How to access.** Click an assignment card. **Back** returns to the list. **Open** shows the Blackboard page in a WhiteBoard window. It stays on that assignment, test, or discussion instead of the school home page.
+**How to access.** Click an assignment card. **Open**, **Mark submitted**, and **Ignore** are on the card. **Back** returns to the list you came from. From the calendar, that button is **Back to calendar** and keeps the same list, week, or month. **Open** shows the Blackboard page in a WhiteBoard window. It stays on that assignment, test, or discussion instead of the school home page.
 
 ## Grades
 
@@ -75,15 +77,15 @@ How to reach each capability. For every control, see [[User Guide]].
 
 **What it does.** Assignments, tests, and other Blackboard events in a list, week, or month. The list is soonest first. Completed assignments are gray.
 
-**How to access.** Top bar → **Calendar**. **List / Week / Month**. In list view, **7 / 14 / 30 days**. **Hide events** drops meetings and other non-assignment items.
+**How to access.** Top bar → **Calendar**. **List / Week / Month**. In list view, **7 / 14 / 30 days**. **Hide events** drops meetings and other non-assignment items. Opening an assignment and choosing **Back to calendar** returns to this same view and month.
 
 ## Settings
 
-**What it does.** Page size, deadline colors, course colors, and Google Calendar.
+**What it does.** Font, page size, deadline colors, course colors, and Google Calendar.
 
 **How to access.** Top bar → **Settings**.
 
-**Related.** Page size is 10, 20, or 50. More than 20 on one page can make the lists lag. Google Calendar, after you paste a Desktop client ID and secret and sign in, updates a calendar named WhiteBoard. Finished work is removed there.
+**Related.** **Font** is Segoe UI, Calibri, Candara, Constantia, Cambria, Georgia, Verdana, Trebuchet MS, or Arial. Page size is 10, 20, or 50. More than 20 on one page can make the lists lag. **Sign in to Google** uses the client built into WhiteBoard. You do not paste an ID. After you sign in, Refresh updates a calendar named WhiteBoard. Finished work is removed there.
 
 ## Shortcuts
 

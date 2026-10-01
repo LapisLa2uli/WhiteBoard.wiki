@@ -88,7 +88,7 @@ There is no Submitted tab. Submitted work is a group on Assignments.
 | Error banners | Shown when a slice failed (profile, deadlines, grades, courses, refresh). |
 | Deadline legend | Explains border colors, course fill, and event chips. |
 | **Upcoming this week** | Deadline cards. Click one for its detail. Empty text: “No deadlines this week.” |
-| **Recent grades** | Click a row for the assignment or the course. |
+| **Recent grades** | Colored with that course’s fill and border. Click a row for the assignment or the course. |
 
 ---
 
@@ -107,11 +107,12 @@ Soonest due dates are first. Items with no date are last.
 | **Mark late as submitted (N)** | Asks **Mark late assignments as submitted?** **Cancel** or **Mark submitted**. Marks every overdue to-do item that passes the old-assignment and course filters. |
 | **Undo not due yet** | Clears your local submitted mark on items that are not due yet. |
 | **To do** folder | Expand or collapse work that is not submitted. |
-| **Submitted** folder | Expand or collapse submitted work. Those cards are gray. |
+| **Submitted** folder | Expand or collapse submitted work. Those cards are gray. The counter does not say overdue. It shows **Submitted**, the time WhiteBoard recorded when you marked it in the app, and how long it has been since the deadline. |
 | Checkmark (**Mark submitted**) | Local mark for that one card. |
+| **Open** | Opens that Blackboard page in a WhiteBoard window. Sits beside Mark submitted and Ignore. |
 | Undo (**Undo**) | Removes your local mark. A real Blackboard submission stays submitted. |
 | Eye-off (**Ignore**) | Hides that assignment. |
-| Card | Click → detail page. |
+| Card | The name, date, and course are on their own lines, larger than the countdown. Click the card, not a button, to open the detail page. |
 
 ---
 
@@ -122,6 +123,7 @@ Soonest due dates are first. Items with no date are last.
 | Search and **Old assignments** | Same as Assignments. |
 | **Select** / **Select all** | Multi-select. |
 | **Restore selected (N)** | Puts the checked items back on Assignments. |
+| **Open** | Opens that Blackboard page in a WhiteBoard window. |
 | Restore icon | Restores that one item. |
 | Card | Click → detail page. |
 
@@ -132,9 +134,10 @@ Soonest due dates are first. Items with no date are last.
 | Control | What it does |
 |---|---|
 | **Back** | Returns to Assignments. |
-| Title, due line, countdown, status chip | Read-only. |
+| **Back to calendar** | Shown when you opened the item from the calendar. Returns to the same list, week, or month. |
+| Title, date, course, countdown, status chip | The name, date, and course are larger and sit above the countdown. |
+| **Open**, **Mark submitted**, **Ignore** | Same three buttons as on the assignment list. |
 | Description | Shown when Blackboard provided text. |
-| **Open** | Opens that Blackboard page in a WhiteBoard document window. Assignments open the upload page. Discussions open the forum. A calendar item that has no assignment page opens its course. The school home page is not used as a stand-in. |
 
 **Not in the saved dashboard:** the item is missing from this snapshot. Use Refresh.
 
@@ -204,7 +207,7 @@ Respects the sidebar filter when **Hide assignments outside this filter** is on.
 | **7 days** / **14 days** / **30 days** | List view only. How far ahead to show. |
 | **Hide events** | Hides meetings and other items that are not assignments or tests. |
 | **Undo not due yet** | Same as on Assignments: clears local submitted marks on items that are not due yet. |
-| Item card or chip | Click → assignment detail or course page. Gray = finished assignment. |
+| Item card or chip | Click → assignment detail, with **Open**, **Mark submitted**, and **Ignore**. **Back to calendar** keeps this view and month. Gray = finished assignment. |
 | Previous / Next | List view, when the range has more rows than the page size. |
 
 ---
@@ -213,6 +216,7 @@ Respects the sidebar filter when **Hide assignments outside this filter** is on.
 
 | Control | What it does |
 |---|---|
+| **Font** | Segoe UI, Calibri, Candara, Constantia, Cambria, Georgia, Verdana, Trebuchet MS, or Arial. |
 | **Blackboard base URL** | The URL from sign-in. Shown so you can check it. Change it on the sign-in page. |
 | **Show 10 / 20 / 50 at once** | How many rows appear before Previous / Next. More than 20 can make the app lag. |
 | Deadline **Change** | Pick a border color for Overdue, Due today, Within 3 days, This week, or Later. |
@@ -220,9 +224,8 @@ Respects the sidebar filter when **Hide assignments outside this filter** is on.
 | Course **Change** | Pick that course’s color. |
 | **Reset** on a course | Back to the automatic color. |
 | **Reset course colors** | Clears every custom course color. |
-| **OAuth client ID** / **secret** | From a Google Cloud Desktop client, with the Calendar API enabled. |
 | **Update the WhiteBoard calendar after each refresh** | When checked, Refresh also updates Google Calendar. |
-| **Sign in to Google** | Browser sign-in for that client. |
+| **Sign in to Google** | Browser sign-in. WhiteBoard already has the Google client, so you do not paste an ID or secret. |
 | **Sync now** | Updates the calendar named WhiteBoard without a full Blackboard refresh. |
 | **Sign out** | Forgets the Google sign-in. |
 
