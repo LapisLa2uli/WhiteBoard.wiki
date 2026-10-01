@@ -1,116 +1,102 @@
 # Features
 
-How to reach each capability. For the control-by-control list, see [[User Guide]].
+How to reach each capability. For every control, see [[User Guide]].
 
 ## Sign in and session
 
-**What it does.** Opens a headless Chrome/Edge session to your school's Blackboard site, signs in with the username and password you type, then loads courses, calendar deadlines, assignment links, submission status, grades, announcements, and course-file metadata.
+**What it does.** Signs in to your school's Blackboard site and loads courses, deadlines, assignment links, submission status, grades, and course files.
 
-**How to access.** Launch WhiteBoard. The login card is the first screen if you are not signed in.
+**How to access.** Launch WhiteBoard. The sign-in card is the first screen.
 
-**Related**
-
-- **Refresh** (top bar or Settings) reloads data. If Blackboard returned 401/403 or the session died, Refresh signs in again using the password still in RAM.
-- **Log out** closes the browser session and forgets the in-memory password.
-- Password is **never** written to disk. Username and school URL are.
+**Related.** **Refresh** reloads data. **Log out** returns to the sign-in page. The password is not written to disk. Username and school URL are.
 
 ## Home
 
-**What it does.** Week-at-a-glance: unsubmitted deadlines in the next 7 days, plus a handful of recent grades.
+**What it does.** This week at a glance: upcoming deadlines, plus recent grades.
 
-**How to access.** Top bar → **Home** (house icon), or it opens automatically after a successful sign-in.
+**How to access.** Top bar → **Home**.
 
-**Related.** Click a row for details; double-click to open in Blackboard. Countdown text updates every second. Card **border color** is how soon it is due; **fill color** is the course.
+**Related.** Click a row for details. The card border is how soon it is due. The fill is the course.
 
 ## Course list (left sidebar)
 
-**What it does.** Lists your courses, search, activity window, and named custom filters (whitelists). Click a course to open its page.
+**What it does.** Lists your courses, with search, an activity window, and named course filters.
 
-**How to access.** Always visible after sign-in on the left.
+**How to access.** Always visible after sign-in, on the left.
 
 **Related**
 
-- **Activity** dropdown: only keep courses with recent grades/announcements/activity in the chosen window (1 week through 1 year, or any).
-- **New** custom filter: name + check courses. Click a filter chip to turn it on or off. **X** deletes it (confirm dialog).
-- **Hide assignments outside this filter:** Home, Assignments, Submitted, Grades, Contents, and Calendar hide work from courses not in the active filter.
-- **Next launch, only load this filter:** the next Refresh/login fetches those courses only (faster, less complete).
+- **Activity:** keep courses with recent activity in the past week, month, 3 months, 6 months, year, or any time.
+- **New** filter: name the list and check courses. Click a chip to turn it on or off. **×** deletes it after you confirm.
+- **Hide assignments outside this filter:** Home, Assignments, Grades, Contents, and Calendar hide work from courses that are filtered out.
+- **Next launch, only load this filter:** the next Refresh fetches those courses only.
 
 ## Course page
 
-**What it does.** One course: upcoming work, grades, latest announcements, and a button to open the course on Blackboard.
+**What it does.** One course: a score ring when Blackboard has one, upcoming work, and grades.
 
-**How to access.** Click a course in the left list, or follow the course name on an assignment detail page.
+**How to access.** Click a course in the left list.
 
 ## Assignments
 
-**What it does.** Unsubmitted work first (when filter is All), then submitted cards in gray. Search, status chips, overdue hiding, multi-select, ignore, and local “mark as submitted.”
+**What it does.** To-do work and a foldable **Submitted** group. Soonest due dates come first. A red badge on the tab counts items still to do.
 
 **How to access.** Top bar → **Assignments**.
 
-**Related.** Status chips: All / Todo / Submitted / Late. Overdue dropdown: show all, hide if >1 week late, hide if >1 month late. Ignore sends items to the Ignored list (local only). Mark as submitted is **local only** — it does not upload a file to Blackboard.
-
-## Submitted
-
-**What it does.** Work that already has a Blackboard submission, a grade, or your local submitted mark.
-
-**How to access.** Top bar → **Submitted**.
+**Related.** Search by title. **Old assignments** can skip work due a long time ago, or before a date. **Mark late as submitted** asks you to confirm, then marks every overdue to-do item. Ignore and Mark as submitted are local only.
 
 ## Ignored
 
-**What it does.** Assignments you hid from the main lists. Restore one or several.
+**What it does.** Assignments you hid. Restore one or several.
 
 **How to access.** Top bar → **Ignored**.
 
-## Assignment / deadline detail
+## Assignment detail
 
-**What it does.** Title, course link, due date, live countdown, status, grade if any, description if present, Open in Blackboard, Mark as submitted / Undo.
+**What it does.** Title, due time, countdown, description when Blackboard sent one, and **Open**.
 
-**How to access.** Click an assignment or calendar/home card. **Back** returns to the previous screen.
+**How to access.** Click an assignment card. **Back** returns to the list. **Open** shows the Blackboard page in a WhiteBoard window. It stays on that assignment, test, or discussion instead of the school home page.
 
 ## Grades
 
-**What it does.** Two folders: **Graded** (posted scores) and **Submitted, not graded**. Unsubmitted work is hidden here.
+**What it does.** A bar for each course, then **Graded** and **Submitted, not graded**.
 
-**How to access.** Top bar → **Grades**. Click a row to open the assignment or course.
+**How to access.** Top bar → **Grades**. Search filters the rows. **View feedback** opens the note when one exists.
 
-## Contents (course files)
+## Contents
 
-**What it does.** Browse course content trees. Metadata arrives with Refresh; file bytes download only when you click **Download**.
+**What it does.** Browse course files. Names load with Refresh. The file itself downloads only when you click **Download**.
 
 **How to access.** Top bar → **Contents**.
 
-**Related.** Views: **Tree**, **Folder**, **Columns** (Finder-style). Checkboxes select files or whole folders. **Download** saves via a file/folder picker. **Open in browser** / the open-icon opens the Blackboard URL.
+**Related.** **Tree**, **Folder**, and **Columns**. The search box matches a folder name, a file name, or an extension such as `pdf`. **Open** shows the Blackboard page in a WhiteBoard window.
 
 ## Calendar
 
-**What it does.** Upcoming deadlines grouped by day.
+**What it does.** Assignments, tests, and other Blackboard events in a list, week, or month. The list is soonest first. Completed assignments are gray.
 
-**How to access.** Top bar → **Calendar**. Chips switch the window: **7 / 14 / 30 days**.
+**How to access.** Top bar → **Calendar**. **List / Week / Month**. In list view, **7 / 14 / 30 days**. **Hide events** drops meetings and other non-assignment items.
 
 ## Settings
 
-**What it does.** School URL, Refresh, clear snapshot cache, Log out, create Desktop / Search shortcuts.
+**What it does.** Page size, deadline colors, course colors, and Google Calendar.
 
 **How to access.** Top bar → **Settings**.
 
+**Related.** Page size is 10, 20, or 50. More than 20 on one page can make the lists lag. Google Calendar, after you paste a Desktop client ID and secret and sign in, updates a calendar named WhiteBoard. Finished work is removed there.
+
 ## Shortcuts
 
-**What it does.** Desktop shortcut plus Start menu (Windows Search) or Applications/Spotlight (macOS).
+**What it does.** A Desktop icon and a Windows Search (Start menu) shortcut.
 
-**How to access.** First sign-in on a packaged build that was **not** installed by the Windows setup, or **Settings → Add shortcuts…**. The Windows installer already writes those `.lnk` files.
-
-## Open in Blackboard
-
-**What it does.** Opens the assignment, test, or course in your normal browser so you can submit or read the official page.
-
-**How to access.** Double-click most work cards, or the **Open in Blackboard** / **Open course in Blackboard** / **Open in browser** buttons.
+**How to access.** The Windows setup asks for each one. A source run (`python run.py`) creates both.
 
 ## Privacy and local data
 
 | Stored | Where |
 |---|---|
-| Username, URL, filters, ignored IDs, local submitted marks | `~/.blackboard_dashboard/settings.json` |
-| Last snapshot (courses, grades, file names, …) | `~/.blackboard_dashboard/snapshot.json` |
-| Password and cookies | Process memory only |
+| Username, URL, filters, ignored items, local submitted marks, colors | `%USERPROFILE%\.whiteboard_slim\settings.json` |
+| Last snapshot (courses, grades, file names) | `%USERPROFILE%\.whiteboard_slim\snapshot.json` |
+| Password | Not saved |
 
-See [[Installation]] and the README for wiping that folder.
+The previous app used `~/.blackboard_dashboard`. WhiteBoard does not read that folder.

@@ -1,49 +1,34 @@
 # Installation
 
-Full command-level detail lives in the repository [README](https://github.com/LapisLa2uli/WhiteBoard/blob/master/README.md). This page is the wiki summary.
+The current app is a Windows window. Older Mac disk images on the Releases page are the previous app.
 
-## Packaged app (distribution)
+## Windows setup
 
-Download from [Releases](https://github.com/LapisLa2uli/WhiteBoard/releases).
+Download `WhiteBoard-<version>-Setup.exe` from [Releases](https://github.com/LapisLa2uli/WhiteBoard/releases).
 
-| File | Machine |
-|---|---|
-| `WhiteBoard-<version>-Setup.exe` | Windows 10/11, 64-bit |
-| `WhiteBoard-<version>-macOS-Intel.dmg` | Intel Mac |
-| `WhiteBoard-<version>-macOS-AppleSilicon.dmg` | Apple Silicon (M1–M4) |
-| Source code zip / tar | Development only |
+You need Windows 10 or 11, 64-bit, and Microsoft Edge. Edge supplies the window. You do not need a separate Chrome install, and you do not need an administrator account.
 
-You also need **Google Chrome** or **Microsoft Edge**. WhiteBoard uses one of them to talk to Blackboard.
+1. Run the setup file.
+2. On the shortcuts page, leave on or turn off:
+   - **Create a Desktop shortcut**
+   - **Add a Windows Search shortcut**
+3. Both start checked. The installed app does not add them again later, so an unchecked box stays off.
+4. Install location: `%LOCALAPPDATA%\Programs\WhiteBoard`.
 
-### Windows
-
-1. Run the setup exe (no administrator account required).
-2. Install location: `%LOCALAPPDATA%\Programs\WhiteBoard`.
-3. The installer creates a Start menu shortcut named **WhiteBoard** (Windows Search) and optionally a Desktop shortcut with the same name.
-4. To **upgrade**, run a newer setup. It replaces the same folder and keeps those shortcut names.
+To upgrade, run a newer setup. It replaces that same folder. Your courses stay in `%USERPROFILE%\.whiteboard_slim`.
 
 Uninstall from Windows Settings → Apps.
 
-### macOS
+## First sign-in
 
-1. Open the **Intel** or **Apple Silicon** `.dmg` that matches **About This Mac**.
-2. Drag WhiteBoard into Applications.
-3. If macOS blocks the app, Control-click WhiteBoard → **Open**.
+School URL, username, and password → **Sign in**. See [[User Guide]].
 
-An Intel Mac cannot run the Apple Silicon disk image.
+The app opens on the sign-in page. It does not open a dashboard saved by an older WhiteBoard. That older data is left in `~/.blackboard_dashboard` and is not read.
 
-### First sign-in
-
-School URL, username, password → **Sign in**. See [[User Guide]].
-
-## Development (source)
+## From source
 
 1. Clone or unzip the source.
-2. Python **3.10+**, then a virtualenv.
-3. `pip install -r requirements.txt`
-4. `python -m playwright install chromium`
-5. `python -m app` (or `python run_whiteboard.py`)
+2. Python 3.10 or newer. No extra packages are required.
+3. From the repository folder, run `python run.py`.
 
-Tests: `python -m unittest test_smoke.py`.
-
-See the README for PowerShell vs macOS activate commands, packaging scripts, and where settings are stored (`~/.blackboard_dashboard/`).
+That opens the same window. On a source run, WhiteBoard also creates a Desktop shortcut and a Start menu entry named **WhiteBoard**, so Windows Search can find it. The Windows setup uses the checkboxes above instead.
